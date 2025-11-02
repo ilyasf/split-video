@@ -1,0 +1,16 @@
+# Ignore video sources and output folders
+video/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtualenv
+venv/
+.env
+
+# Editor
+.vscode/
+*.swp
